@@ -46,7 +46,7 @@ public class PrayerReceiver extends BroadcastReceiver {
 
     static void show(Context c, String ar, String en, String time) {
         if (Build.VERSION.SDK_INT >= 23 && !Settings.canDrawOverlays(c)) return;
-        pauseMedia(c);
+        final boolean wasPlaying = pauseMedia(c);
         WindowManager wm = (WindowManager) c.getSystemService(Context.WINDOW_SERVICE);
         float dp = c.getResources().getDisplayMetrics().density;
 
@@ -89,18 +89,35 @@ public class PrayerReceiver extends BroadcastReceiver {
         new Handler(Looper.getMainLooper()).postDelayed(() ->
                 card.animate().alpha(0f).translationY(-120 * dp).setDuration(450).withEndAction(() -> {
                     try { wm.removeView(card); } catch (Exception ignored) { }
+                    if (wasPlaying) resumeMedia(c);
                 }).start(), 20000);
     }
 
     static Context appCtx;
 
-    /** Pauses whatever is playing: media PAUSE key to the foreground app, plus taking audio focus. */
-    static void pauseMedia(Context c) {
+    private static final android.media.AudioManager.OnAudioFocusChangeListener FOCUS = fc -> { };
+
+    /** Pauses whatever is playing (audio focus + media PAUSE key). Returns true if something was playing. */
+    static boolean pauseMedia(Context c) {
+        boolean playing = false;
         try {
             android.media.AudioManager am = (android.media.AudioManager) c.getSystemService(Context.AUDIO_SERVICE);
-            if (am != null) am.requestAudioFocus(null, android.media.AudioManager.STREAM_MUSIC, android.media.AudioManager.AUDIOFOCUS_GAIN);
+            if (am != null) {
+                playing = am.isMusicActive();
+                am.requestAudioFocus(FOCUS, android.media.AudioManager.STREAM_MUSIC, android.media.AudioManager.AUDIOFOCUS_GAIN_TRANSIENT);
+            }
         } catch (Exception ignored) { }
         new Thread(() -> { try { Adb.shell(c, "input keyevent 127"); } catch (Exception ignored) { } }).start();
+        return playing;
+    }
+
+    /** After the alert: give audio focus back and press PLAY so the paused show continues. */
+    static void resumeMedia(Context c) {
+        try {
+            android.media.AudioManager am = (android.media.AudioManager) c.getSystemService(Context.AUDIO_SERVICE);
+            if (am != null) am.abandonAudioFocus(FOCUS);
+        } catch (Exception ignored) { }
+        new Thread(() -> { try { Thread.sleep(600); Adb.shell(c, "input keyevent 126"); } catch (Exception ignored) { } }).start();
     }
 
     static void speak(Context c, String text) {

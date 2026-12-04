@@ -589,8 +589,8 @@ function showFact(now){var list=(news.facts&&news.facts.length)?news.facts:FACTS
 function showDaily(){showHadith(true);showFact(true)}
 function loadNews(){
   if(!/^https?:/.test(location.protocol))return;
-  fetch("news.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()})
-  .then(function(j){if(j&&j.items&&j.items.length){netOk.n=1;var fresh=j.updated!==news.updated;news=j;if(fresh){nwIdx=0;showNews(true);fcIdx=0;showFact(true)}}}).catch(function(){})}
+  fetch("news.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;netOk.n=r.headers.get("X-From-Cache")?0:1;return r.json()})
+  .then(function(j){if(j&&j.items&&j.items.length){var fresh=j.updated!==news.updated;news=j;if(fresh){nwIdx=0;showNews(true);fcIdx=0;showFact(true)}}}).catch(function(){})}
 function showNews(now){
   var items=news.items||[],box=$("nwR");
   if(!items.length){$("nwT").textContent="بانتظار أول تحديث للأخبار";$("nwS").textContent="";$("nwM").textContent="";return}
@@ -605,7 +605,7 @@ function showNews(now){
 /* shared data (trends + fixtures) from data.json; the embedded lists above are the offline fallback */
 function loadData(){
   if(!/^https?:/.test(location.protocol))return;
-  fetch("data.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){netOk.d=1;
+  fetch("data.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;netOk.d=r.headers.get("X-From-Cache")?0:1;return r.json()}).then(function(d){
     if(d.trends&&d.trends.nf&&d.trends.sh){TRENDS=d.trends;showNew()}
     if(d.fixtures&&d.fixtures.length){FIX=d.fixtures.map(function(r){return{at:Date.parse(r[0]),comp:r[1]==="CL"?CL:PL,home:r[4]||r[2],away:r[5]||r[3]}});tick()}
   }).catch(function(){})}

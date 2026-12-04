@@ -377,7 +377,7 @@ function openMovie(m){if(!m)return;var p=PLAT[m.p]||PLAT[PICK_DEF];rememberOpen(
 
 function loadData(){
   var base=/^https?:/.test(location.protocol)?"":"https://hastv309.github.io/TV/";
-  fetch(base+"data.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){netOk.d=1;DATA=d;renderMovies();renderInfo();paintFocus()}).catch(function(){})}
+  fetch(base+"data.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;netOk.d=r.headers.get("X-From-Cache")?0:1;return r.json()}).then(function(d){DATA=d;renderMovies();renderInfo();paintFocus()}).catch(function(){})}
 
 /* ---------- clock, prayer, weather, match ---------- */
 var EN_WD=["SUNDAY","MONDAY","TUESDAY","WEDNESDAY","THURSDAY","FRIDAY","SATURDAY"];

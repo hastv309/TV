@@ -8,13 +8,15 @@ self.addEventListener("install",function(e){
 self.addEventListener("activate",function(e){
   e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k!==PAGES&&k!==MEDIA}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
 function bare(u){var x=new URL(u);x.search="";x.hash="";return x.href}
+function stale(r){if(!r)return r;var h=new Headers(r.headers);h.set("X-From-Cache","1");return r.blob().then(function(b){return new Response(b,{status:r.status,statusText:r.statusText,headers:h})})}
+function cached(key){return caches.match(key).then(stale)}
 function netFirst(req,key){
   return new Promise(function(res){
-    var done=false,t=setTimeout(function(){caches.match(key).then(function(r){if(r&&!done){done=true;res(r)}})},6000);
+    var done=false,t=setTimeout(function(){cached(key).then(function(r){if(r&&!done){done=true;res(r)}})},8000);
     fetch(req).then(function(r){
       if(r&&r.ok){var cp=r.clone();caches.open(PAGES).then(function(c){c.put(key,cp)})}
       if(!done){done=true;clearTimeout(t);res(r)}
-    }).catch(function(){caches.match(key).then(function(r){if(!done){done=true;clearTimeout(t);res(r||Response.error())}})})})}
+    }).catch(function(){cached(key).then(function(r){if(!done){done=true;clearTimeout(t);res(r||Response.error())}})})})}
 function trim(c,max){c.keys().then(function(ks){if(ks.length>max)ks.slice(0,ks.length-max).forEach(function(k){c.delete(k)})})}
 function cacheFirst(req){
   return caches.open(MEDIA).then(function(c){return c.match(req.url).then(function(hit){

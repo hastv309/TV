@@ -370,8 +370,8 @@ function renderMovies(){
   pickInfo(0);
   $("movies").querySelector(".h").hidden=!pickItems.length;}
 function pickInfo(c){var m=pickItems[c],el=$("pinfo");if(!el)return;if(!m){el.hidden=true;return}el.hidden=false;
-  var t=el.querySelector(".t");t.textContent=m.t;t.dir="auto";var sm=document.createElement("small");sm.textContent=[m.r?"IMDb "+m.r:"",m.y,m.rt].filter(Boolean).join(" · ");sm.dir="ltr";t.appendChild(sm);
-  el.querySelector(".m").textContent=[m.r?"IMDb "+m.r:"",m.y,m.rt].filter(Boolean).join(" · ");
+  var t=el.querySelector(".t");t.textContent=m.t;t.dir="auto";var sm=document.createElement("small");sm.textContent=[m.r?(m.rs||"IMDb")+" "+m.r:"",m.y,m.rt].filter(Boolean).join(" · ");sm.dir="ltr";t.appendChild(sm);
+  el.querySelector(".m").textContent=[m.r?(m.rs||"IMDb")+" "+m.r:"",m.y,m.rt].filter(Boolean).join(" · ");
   var d=el.querySelector(".d");d.textContent=m.d||m.why||"";d.dir="auto"}
 function openMovie(m){if(!m)return;var p=PLAT[m.p]||PLAT[PICK_DEF];rememberOpen(p.pkg);if(tvCall("launch",p.pkg)===false)toast("Could not open "+p.name)}
 

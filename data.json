@@ -2,30 +2,21 @@
  "_note": "Shared by index.html (screensaver) and home.html (launcher). fixtures: [kickoff UTC, PL|CL, home EN, away EN, home AR, away AR, MENA TV channel EN]. movies: picks = 9 weekend picks, 3 per genre in order COMEDY, ACTION, THRILLER, Arabic film first in each {t,g,ar,why,r,y,rt,p?:nf|sh|ar|lm,img?,q?} (no p = any source, OK opens Aroma); nf/sh = top 3 films {t,g?,img?,q?}. img optional (poster URL); q optional English search title for the poster lookup.",
  "trends": {
   "nf": [
-   "Never Surrender",
-   "Heartland",
-   "Steps",
-   "Daayra",
-   "Guarding Stars"
+   "Tarot",
+   "Trust",
+   "7 Dogs",
+   "The Garfield Movie",
+   "Secrets"
   ],
   "sh": [
-   "راعي الأجرب",
-   "فيها ايه يعني؟!",
-   "مسألة حياة أو موت",
-   "B32",
-   "بوابة الصعود"
+   "شرهة العوجا",
+   "القيد",
+   "الكلام على إيه؟!: أول ليلة",
+   "Never Let Go",
+   "أغنية الغراب"
   ]
  },
  "fixtures": [
-  [
-   "2026-12-02T20:15Z",
-   "PL",
-   "Brentford",
-   "Arsenal",
-   "برينتفورد",
-   "أرسنال",
-   "beIN SPORTS 3"
-  ],
   [
    "2026-12-06T16:30Z",
    "PL",
@@ -51,7 +42,7 @@
    "Bournemouth",
    "أرسنال",
    "بورنموث",
-   "beIN SPORTS"
+   "beIN SPORTS 1"
   ],
   [
    "2026-12-20T16:30Z",
@@ -100,133 +91,119 @@
   ]
  ],
  "movies": {
-  "updated": "2026-12-04",
+  "updated": "2026-12-10",
   "picks": [
    {
-    "t": "صقر وكناريا",
-    "q": "Saqr W Kanaria",
+    "t": "مملكة القصب",
+    "q": "The President's Cake",
     "g": "ARABIC",
     "ar": true,
-    "r": "7.7",
-    "rs": "elCinema",
+    "r": "7.5",
     "y": 2026,
-    "rt": "2h 5m",
-    "d": "مرتزق محترف يقرر اعتزال حياته الخطرة، فيلتقي بكاتب فاشل مهووس بالجاسوسية وتبدأ مطاردات ومواقف كوميدية. محمد إمام وشيكو.",
-    "img": "https://hastv309.github.io/TV/posters/e2482cb697be.jpg"
+    "rt": "1h 46m",
+    "d": "في عراق التسعينات، طفلة تُكلَّف بخبز كعكة عيد ميلاد الرئيس، فتخوض مغامرة في المدينة بحثًا عن المكونات."
    },
    {
-    "t": "إذما",
-    "q": "Ithma 2026",
+    "t": "نجوم الأمل والألم",
+    "q": "A Sad and Beautiful World",
     "g": "ARABIC",
     "ar": true,
-    "r": "7.1",
+    "r": "7.4",
     "y": 2026,
     "rt": "1h 50m",
-    "d": "رجل في الثلاثينيات تصله هدية عيد ميلاد غامضة تقلب حياته، فيراجع ماضيه ويحاول إصلاح ما انكسر. بطولة أحمد داود.",
-    "img": "https://hastv309.github.io/TV/posters/9370c6714459.jpg"
+    "d": "قصة حب لبنانية تمتد ثلاثة عقود بين نينو وياسمينا، وحيرتهما بين بناء عائلة في لبنان أو الرحيل."
    },
    {
-    "t": "شباب البومب 3",
-    "q": "Shabab Albomb 3",
+    "t": "إيجي بست",
+    "q": "EgyBest",
     "g": "ARABIC",
     "ar": true,
+    "r": "6.8",
     "y": 2026,
     "rt": "",
-    "d": "عامر وشلته في رحلة صيفية مليانة مفاجآت ومواقف كوميدية. الجزء الثالث من السلسلة السعودية والأعلى إيرادًا بينها.",
-    "img": "https://hastv309.github.io/TV/posters/120d29e94a09.jpg"
+    "d": "صديقان من حي المرج يؤسسان منصة لقرصنة الأفلام من الصفر، فيدخلان عالمًا خطرًا. كوميديا تشويقية عن أحداث حقيقية."
    },
    {
-    "t": "The Furious",
+    "t": "The Hunger Games: Sunrise on the Reaping",
     "g": "ACTION",
     "ar": false,
-    "r": "7.2",
+    "r": "7.4",
     "y": 2026,
-    "rt": "1h 53m",
-    "d": "أب يخوض حربًا شرسة ضد شبكة إجرامية خطفت ابنته بعد أن خذلته الشرطة. أكشن فنون قتالية من هونغ كونغ.",
-    "img": "https://hastv309.github.io/TV/posters/39c316a2e771.jpg"
+    "rt": "2h 39m",
+    "d": "قبل أحداث السلسلة بعقود، يُجبر الشاب هايميتش على دخول ألعاب الجوع الخمسين ويقاتل من أجل النجاة."
    },
    {
-    "t": "Mortal Kombat II",
+    "t": "Ramayana: Rise of a Legend",
     "g": "ACTION",
     "ar": false,
-    "r": "6.7",
+    "r": "8.1",
     "y": 2026,
-    "rt": "1h 56m",
-    "d": "نجم أكشن انتهت أيام مجده يُستدعى للدفاع عن الأرض في بطولة قتالية أسطورية ضد قوى العالم الآخر.",
-    "img": "https://hastv309.github.io/TV/posters/cba8d05cde68.jpg"
+    "rt": "3h 13m",
+    "d": "ملحمة هندية ضخمة مقتبسة من الأساطير: الأمير راما في مواجهة الملك رافانا الذي لا يُهزم بسهولة."
    },
    {
-    "t": "Hope",
-    "q": "Hope 2026 Na Hong-jin",
+    "t": "Peaky Blinders: The Immortal Man",
     "g": "ACTION",
     "ar": false,
-    "r": "6.6",
+    "r": "6.5",
     "y": 2026,
-    "rt": "2h 40m",
-    "d": "قائد شرطة في بلدة كورية نائية يطارد مع سكانها كائنًا غامضًا يهدد بتدمير المكان. خيال علمي وأكشن كوري.",
-    "img": "https://hastv309.github.io/TV/posters/9943e45b1520.jpg"
+    "rt": "1h 52m",
+    "d": "في الحرب العالمية الثانية يعود تومي شيلبي إلى برمنغهام لينتشل ابنه من مخطط نازي يهدد بريطانيا.",
+    "p": "nf"
    },
    {
-    "t": "Is God Is",
+    "t": "The Only Living Pickpocket in New York",
     "g": "THRILLER",
     "ar": false,
     "r": "7.3",
     "y": 2026,
-    "rt": "1h 39m",
-    "d": "شقيقتان توأم تنطلقان في رحلة انتقام عبر البلاد لمواجهة أب قاسٍ وماضٍ عائلي مؤلم.",
-    "img": "https://hastv309.github.io/TV/posters/ed63bb2710a4.jpg"
+    "rt": "1h 28m",
+    "d": "نشّال مخضرم يسرق بالخطأ غرضًا ثمينًا من عائلة إجرامية ثم يفقده، فيسابق الوقت لاستعادته في نيويورك."
    },
    {
-    "t": "Dead Man's Wire",
+    "t": "Tuner",
     "g": "THRILLER",
     "ar": false,
-    "r": "6.7",
+    "r": "7.2",
     "y": 2026,
-    "rt": "1h 45m",
-    "d": "قصة حقيقية: رجل يحتجز مصرفيًا رهينة عام 1977 ببندقية مربوطة برقبته، مطالبًا بالمال واعتذار علني.",
-    "img": "https://hastv309.github.io/TV/posters/6ace18db5e65.jpg"
+    "rt": "1h 48m",
+    "d": "عازف بيانو سابق بسمع خارق يعمل ضابطًا لأوتار البيانو، فتقوده موهبته إلى عالم فتح الخزنات."
    },
    {
-    "t": "The Housemaid",
+    "t": "Dridam",
     "g": "THRILLER",
     "ar": false,
-    "r": "6.7",
-    "y": 2025,
-    "rt": "2h 11m",
-    "d": "شابة بماضٍ مضطرب تعمل خادمة لدى عائلة ثرية، فتكتشف أسرارًا مظلمة تهدد حياتها. مقتبس من الرواية الشهيرة.",
-    "img": "https://hastv309.github.io/TV/posters/3ff2009f8a25.jpg"
+    "r": "7.0",
+    "y": 2026,
+    "rt": "2h 7m",
+    "d": "ضابط شرطة هندي يصل إلى مركز هادئ، فتُكتشف رفات بشرية وأمامه أسبوع واحد لحل الجريمة."
    }
   ],
   "nf": [
    {
-    "t": "Never Surrender",
-    "g": "Action",
-    "img": "https://hastv309.github.io/TV/posters/f34f251909d4.jpg"
+    "t": "Tarot",
+    "g": "Horror"
    },
    {
-    "t": "Heartland",
-    "g": "Thriller",
-    "img": "https://hastv309.github.io/TV/posters/d9420082811e.jpg"
+    "t": "Trust"
    },
    {
-    "t": "Steps",
-    "g": "Animation",
-    "img": "https://hastv309.github.io/TV/posters/6578912eabc4.jpg"
+    "t": "7 Dogs",
+    "g": "Action"
    }
   ],
   "sh": [
    {
-    "t": "راعي الأجرب"
+    "t": "شرهة العوجا"
    },
    {
-    "t": "فيها ايه يعني؟!",
+    "t": "القيد",
+    "q": "AlGaid"
+   },
+   {
+    "t": "الكلام على إيه؟!: أول ليلة",
+    "q": "El Kalam Ala Eh",
     "g": "Comedy"
-   },
-   {
-    "t": "مسألة حياة أو موت",
-    "q": "A Matter of Life and Death",
-    "y": 2025,
-    "img": "https://hastv309.github.io/TV/posters/1bf75c252c17.jpg"
    }
   ]
  }

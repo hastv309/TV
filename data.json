@@ -208,10 +208,12 @@
   "nf": [
    {
     "t": "Bad Day",
-    "g": "Comedy"
+    "g": "Comedy",
+    "img": "https://hastv309.github.io/TV/posters/6d78fd8edb37.jpg"
    },
    {
-    "t": "Tarot"
+    "t": "Tarot",
+    "img": "https://hastv309.github.io/TV/posters/3e30c9b6b082.jpg"
    },
    {
     "t": "7 Dogs",

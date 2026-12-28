@@ -2,11 +2,11 @@
  "_note": "Shared by index.html (screensaver) and home.html (launcher). fixtures: [kickoff UTC, PL|CL, home EN, away EN, home AR, away AR, MENA TV channel EN]. movies: picks = 9 weekend picks, 3 per genre in order COMEDY, ACTION, THRILLER, Arabic film first in each {t,g,ar,why,r,y,rt,p?:nf|sh|ar|lm,img?,q?} (no p = any source, OK opens Aroma); nf/sh = top 3 films {t,g?,img?,q?}. img optional (poster URL); q optional English search title for the poster lookup.",
  "trends": {
   "nf": [
-   "Give Me Some Sugah",
    "Proxies",
-   "Bad Boys: Ride or Die",
    "Bad Day",
-   "Barbarian"
+   "Give Me Some Sugah",
+   "Mission: Impossible - The Final Reckoning",
+   "Nobody"
   ],
   "sh": [
    "القيد",
@@ -17,15 +17,6 @@
   ]
  },
  "fixtures": [
-  [
-   "2026-12-20T16:30Z",
-   "PL",
-   "Arsenal",
-   "Man United",
-   "أرسنال",
-   "مانشستر يونايتد",
-   "beIN SPORTS 1"
-  ],
   [
    "2026-12-27T19:00Z",
    "PL",
@@ -42,7 +33,7 @@
    "Arsenal",
    "فولهام",
    "أرسنال",
-   "beIN SPORTS"
+   "beIN SPORTS 1"
   ],
   [
    "2027-01-02T15:00Z",
@@ -207,17 +198,15 @@
   ],
   "nf": [
    {
-    "t": "Give Me Some Sugah",
-    "img": "https://hastv309.github.io/TV/posters/2fcda45d48b7.jpg"
-   },
-   {
     "t": "Proxies",
     "img": "https://hastv309.github.io/TV/posters/d93bb4ae0d82.jpg"
    },
    {
-    "t": "Bad Boys: Ride or Die",
-    "g": "Action",
-    "img": "https://hastv309.github.io/TV/posters/f6617f0cb29f.jpg"
+    "t": "Bad Day"
+   },
+   {
+    "t": "Give Me Some Sugah",
+    "img": "https://hastv309.github.io/TV/posters/2fcda45d48b7.jpg"
    }
   ],
   "sh": [

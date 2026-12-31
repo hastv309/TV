@@ -2,11 +2,11 @@
  "_note": "Shared by index.html (screensaver) and home.html (launcher). fixtures: [kickoff UTC, PL|CL, home EN, away EN, home AR, away AR, MENA TV channel EN]. movies: picks = 9 weekend picks, 3 per genre in order COMEDY, ACTION, THRILLER, Arabic film first in each {t,g,ar,why,r,y,rt,p?:nf|sh|ar|lm,img?,q?} (no p = any source, OK opens Aroma); nf/sh = top 3 films {t,g?,img?,q?}. img optional (poster URL); q optional English search title for the poster lookup.",
  "trends": {
   "nf": [
-   "Proxies",
-   "Bad Day",
    "Give Me Some Sugah",
-   "Mission: Impossible - The Final Reckoning",
-   "Nobody"
+   "Proxies",
+   "The Woman in the Yard",
+   "Mission: Cross 2",
+   "The Further Mis-Adventures of Cliff Booth"
   ],
   "sh": [
    "القيد",
@@ -100,114 +100,108 @@
   ]
  ],
  "movies": {
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "picks": [
    {
-    "t": "العيون الساهرة: الساس",
-    "q": "The Watchful Eyes",
+    "t": "القصص",
+    "q": "The Stories",
     "g": "ARABIC",
     "ar": true,
-    "r": "7.2",
+    "r": "7.7",
     "y": 2026,
     "rt": "",
-    "d": "فيلم جريمة سعودي مع يعقوب الفرحان: اختفاء فتاة في الرياض يقود التحقيق إلى شبكة مخدرات خطيرة. تصدّر شباك التذاكر السعودي ٣ أسابيع.",
-    "img": "https://hastv309.github.io/TV/posters/fd598a237f3b.jpg"
+    "p": "sh",
+    "d": "قصة حب مصرية دافئة: عازف بيانو شاب في القاهرة يتعرّف بالمراسلة على فتاة نمساوية، وتستمر حكايتهما عبر عقود من التحولات."
    },
    {
-    "t": "ليلة باظت خالص",
-    "q": "Leila Bazet Khales",
+    "t": "عالم حزين وجميل",
+    "q": "A Sad and Beautiful World",
     "g": "ARABIC",
     "ar": true,
-    "r": "7.0",
+    "r": "7.4",
     "y": 2026,
-    "rt": "",
-    "d": "كوميديا مصرية مع أحمد مالك: ليلة العيد يطلع عريس مع ابن عمه يدبّرون باقي فلوس قاعة الفرح، فتتحول الليلة إلى سلسلة مواقف مجنونة في القاهرة.",
-    "img": "https://hastv309.github.io/TV/posters/1ffdaeb367a8.jpg"
+    "rt": "1h 50m",
+    "d": "كوميديا رومانسية لبنانية: نينو وياسمينة حبيبا طفولة يلتقيان ويفترقان مرارًا على مدى ثلاثين سنة من تقلبات لبنان."
    },
    {
-    "t": "عكس سير",
-    "q": "Aks Seir",
+    "t": "السادة الأفاضل",
+    "q": "The Gentlemen",
     "g": "ARABIC",
     "ar": true,
-    "r": "6.5",
-    "y": 2026,
-    "rt": "1h 40m",
-    "d": "أكشن وكوميديا سعودية: ناجي يحاول إنقاذ زوجته من السجن بمساعدة شاب متهور، فتتوالى المطاردات والقرارات الخاطئة.",
-    "img": "https://hastv309.github.io/TV/posters/26f22ee78a4e.jpg"
+    "r": "7.5",
+    "y": 2025,
+    "rt": "2h 12m",
+    "d": "كوميديا مصرية سوداء: بعد وفاة والدهم يكتشف الإخوة أبو الفضل ديونه ودائنًا غامضًا وآثارًا مريبة تقلب حياتهم."
    },
    {
-    "t": "Dune: Part Three",
+    "t": "DC",
     "g": "ACTION",
     "ar": false,
-    "r": "8.0",
+    "r": "7.8",
     "y": 2026,
     "rt": "",
-    "d": "الفصل الأخير من ملحمة دوني فيلنوف: بول أتريديز يواجه عواقب حربه المقدسة وصراعًا جديدًا على عرش الإمبراطورية.",
-    "img": "https://hastv309.github.io/TV/posters/7b20eb4ef9e5.jpg"
+    "d": "أكشن تاميلي هندي: داس وشاندرا يتحالفان في حرب انتقام عنيفة ضد رجال شرطة فاسدين بعد مقتل شخص عزيز."
    },
    {
-    "t": "Avengers: Doomsday",
-    "g": "ACTION",
-    "ar": false,
-    "r": "6.8",
-    "y": 2026,
-    "rt": "",
-    "d": "أبطال مارفل يجتمعون من جديد في مواجهة دكتور دوم، في معركة مصيرية تهدد الأكوان كلها.",
-    "img": "https://hastv309.github.io/TV/posters/9559f39f012a.jpg"
-   },
-   {
-    "t": "Star Wars: The Mandalorian and Grogu",
+    "t": "Facing El Chapo",
     "g": "ACTION",
     "ar": false,
     "r": "6.7",
     "y": 2026,
-    "rt": "2h 12m",
-    "d": "المحارب الماندالوري وصغيره غروغو ينطلقان في مهمة جديدة لملاحقة شرّ صاعد يهدد الجمهورية الجديدة.",
-    "img": "https://hastv309.github.io/TV/posters/d7845e14278d.jpg"
+    "rt": "1h 31m",
+    "p": "nf",
+    "d": "أكشن مكسيكي من قصة حقيقية: شرطيان في دورية روتينية يوقفان سيارة فيها إل تشابو، وعليهما النجاة حتى الصباح."
    },
    {
-    "t": "Pressure",
-    "g": "THRILLER",
-    "ar": false,
-    "r": "7.3",
-    "y": 2026,
-    "rt": "1h 41m",
-    "d": "قبل إنزال النورماندي بأيام، يتصادم أيزنهاور مع خبير أرصاد يحذّر من عاصفة قد تُفشل أكبر عملية عسكرية في التاريخ.",
-    "img": "https://hastv309.github.io/TV/posters/3b4c0c6565e0.jpg"
-   },
-   {
-    "t": "The Samurai and the Prisoner",
-    "g": "THRILLER",
+    "t": "Good Luck, Have Fun, Don't Die",
+    "g": "ACTION",
     "ar": false,
     "r": "7.0",
     "y": 2026,
-    "rt": "2h 27m",
-    "d": "لغز ياباني تاريخي: سيد قلعة محاصرة يستعين بسجين داهية لحل سلسلة جرائم غامضة وكشف الخائن بين رجاله.",
-    "img": "https://hastv309.github.io/TV/posters/f0fe9572458d.jpg"
+    "rt": "2h 14m",
+    "d": "خيال علمي وأكشن كوميدي مع سام روكويل: رجل من المستقبل يحتجز روّاد مطعم ليلة كاملة ليجنّد فريقًا يوقف كارثة ذكاء اصطناعي."
    },
    {
-    "t": "The Sheep Detectives",
+    "t": "The Further Mis-Adventures of Cliff Booth",
     "g": "THRILLER",
     "ar": false,
     "r": "7.3",
     "y": 2026,
-    "rt": "",
-    "d": "لغز بوليسي خفيف الظل: خرفان مزرعة ريفية يقررون التحقيق بأنفسهم في مقتل راعيهم، مع هيو جاكمان.",
-    "img": "https://hastv309.github.io/TV/posters/d59b0d4a91c4.jpg"
+    "rt": "2h 23m",
+    "p": "nf",
+    "d": "جريمة وتشويق من ديفيد فينشر مع براد بيت: كليف بوث يعمل مصلّحًا للمشاكل في هوليوود ١٩٧٧ ويتورط مع نجم وعصابة."
+   },
+   {
+    "t": "Mayday",
+    "g": "THRILLER",
+    "ar": false,
+    "r": "6.8",
+    "y": 2026,
+    "rt": "1h 51m",
+    "d": "تشويق ومغامرة خفيفة الظل مع رايان رينولدز: طيار أمريكي يسقط خلف الستار الحديدي فيساعده عميل سابق في الـKGB على الهرب."
+   },
+   {
+    "t": "The Rivals of Amziah King",
+    "g": "THRILLER",
+    "ar": false,
+    "r": "6.5",
+    "y": 2026,
+    "rt": "2h 10m",
+    "d": "تشويق جريمة مع ماثيو ماكونهي: صراع ومنافسة خطيرة بين تجار العسل في ريف أوكلاهوما تتحول إلى لعبة نفوذ ودم."
    }
   ],
   "nf": [
+   {
+    "t": "Give Me Some Sugah",
+    "img": "https://hastv309.github.io/TV/posters/2fcda45d48b7.jpg"
+   },
    {
     "t": "Proxies",
     "img": "https://hastv309.github.io/TV/posters/d93bb4ae0d82.jpg"
    },
    {
-    "t": "Bad Day",
-    "img": "https://hastv309.github.io/TV/posters/6d78fd8edb37.jpg"
-   },
-   {
-    "t": "Give Me Some Sugah",
-    "img": "https://hastv309.github.io/TV/posters/2fcda45d48b7.jpg"
+    "t": "The Woman in the Yard",
+    "g": "Thriller"
    }
   ],
   "sh": [
